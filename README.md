@@ -217,8 +217,7 @@ request p99 requires an application-level test.
   limit refuses `mlockall` it is skipped, unless `RS_ALLOC_REQUIRE_MLOCK` is
   set (CI raises the limit and sets it).
 
-Development and CI use Rust 1.100.0. CI tests Linux x86_64 and arm64 (built with 64 KiB pages), macOS and
-Windows, plus the minimum Rust version (1.85), and runs `cargo-deny`.
+CI uses Rust 1.100.0 on Linux x86_64 for allocator tests, static linkage checks, linting and `cargo-deny`. Other platforms and the minimum Rust version are tested separately when needed.
 
 ## Licence
 
